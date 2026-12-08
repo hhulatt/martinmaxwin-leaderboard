@@ -15,16 +15,16 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 10781.91,
+  "totalWagered": 11043.21,
   "playerCount": 16,
-  "cacheUpdatedAt": "2026-12-08 07:59:41",
-  "updatedAt": "2026-12-08T07:59:41.625Z",
+  "cacheUpdatedAt": "2026-12-08 10:26:38",
+  "updatedAt": "2026-12-08T10:26:38.799Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Bo***********in",
       "hash": "c1b1709a77ef20b9",
-      "wagered": 2451.12,
+      "wagered": 2451.83,
       "prize": 200
     },
     {
@@ -38,21 +38,21 @@
       "rank": 3,
       "masked": "IT***BB",
       "hash": "ab020ca894181d4b",
-      "wagered": 1452.24,
+      "wagered": 1452.43,
       "prize": 80
     },
     {
       "rank": 4,
-      "masked": "Sp**********in",
-      "hash": "6b3a082df5a51bb0",
-      "wagered": 1200.34,
+      "masked": "ma*********69",
+      "hash": "292eeb73baf376eb",
+      "wagered": 1371.51,
       "prize": 60
     },
     {
       "rank": 5,
-      "masked": "ma*********69",
-      "hash": "292eeb73baf376eb",
-      "wagered": 1111.1,
+      "masked": "Sp**********in",
+      "hash": "6b3a082df5a51bb0",
+      "wagered": 1200.34,
       "prize": 40
     },
     {
