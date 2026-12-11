@@ -13,72 +13,72 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 7176.13,
+  "totalWagered": 9665.96,
   "playerCount": 12,
-  "cacheUpdatedAt": "2026-12-10 13:51:16",
-  "updatedAt": "2026-12-10T13:51:16.131Z",
+  "cacheUpdatedAt": "2026-12-11 11:53:33",
+  "updatedAt": "2026-12-11T11:53:33.072Z",
   "entries": [
     {
       "rank": 1,
-      "masked": "Ja******Jr",
-      "hash": "cba88d73f2ff8401",
-      "wagered": 2277.16,
+      "masked": "Hu**GG",
+      "hash": "1cb8ec665609a2cd",
+      "wagered": 3909.6,
       "prize": 25
     },
     {
       "rank": 2,
-      "masked": "Hu**GG",
-      "hash": "1cb8ec665609a2cd",
-      "wagered": 2170,
+      "masked": "Ja******Jr",
+      "hash": "cba88d73f2ff8401",
+      "wagered": 2280.88,
       "prize": 15
     },
     {
       "rank": 3,
       "masked": "ma*********69",
       "hash": "292eeb73baf376eb",
-      "wagered": 1316.17,
+      "wagered": 1335.39,
       "prize": 10
     },
     {
       "rank": 4,
+      "masked": "Sp**********in",
+      "hash": "6b3a082df5a51bb0",
+      "wagered": 932.1,
+      "prize": 0
+    },
+    {
+      "rank": 5,
       "masked": "Il**********lI",
       "hash": "75ccb309dfb94bea",
       "wagered": 619.8,
       "prize": 0
     },
     {
-      "rank": 5,
+      "rank": 6,
       "masked": "ha*********on",
       "hash": "0d5ad7122d7f2b03",
       "wagered": 274.57,
       "prize": 0
     },
     {
-      "rank": 6,
-      "masked": "Sp**********in",
-      "hash": "6b3a082df5a51bb0",
-      "wagered": 224.81,
-      "prize": 0
-    },
-    {
       "rank": 7,
       "masked": "Bo***********in",
       "hash": "c1b1709a77ef20b9",
-      "wagered": 199.89,
+      "wagered": 212.81,
       "prize": 0
     },
     {
       "rank": 8,
-      "masked": "Ma*******pa",
-      "hash": "8d418f08bb4ad396",
-      "wagered": 30.19,
+      "masked": "ma********dy",
+      "hash": "c31b097b4b62e66d",
+      "wagered": 33.6,
       "prize": 0
     },
     {
       "rank": 9,
-      "masked": "ma********dy",
-      "hash": "c31b097b4b62e66d",
-      "wagered": 26.52,
+      "masked": "Ma*******pa",
+      "hash": "8d418f08bb4ad396",
+      "wagered": 30.19,
       "prize": 0
     },
     {
