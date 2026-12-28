@@ -1,7 +1,7 @@
 {
-  "cycle": "2026-12-21",
-  "periodStart": "2026-12-21",
-  "periodEnd": "2026-12-27",
+  "cycle": "2026-12-28",
+  "periodStart": "2026-12-28",
+  "periodEnd": "2027-01-03",
   "cycleMode": "weekly",
   "cycleStartDay": 1,
   "timezone": "Europe/London",
@@ -13,92 +13,36 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 18334.66,
-  "playerCount": 12,
-  "cacheUpdatedAt": "2026-12-27 05:00:07",
-  "updatedAt": "2026-12-27T05:00:07.408Z",
+  "totalWagered": 84.03,
+  "playerCount": 4,
+  "cacheUpdatedAt": "2026-12-28 02:31:04",
+  "updatedAt": "2026-12-28T02:37:12.287Z",
   "entries": [
     {
       "rank": 1,
-      "masked": "Ma*******pa",
-      "hash": "8d418f08bb4ad396",
-      "wagered": 9945.21,
+      "masked": "Hu**GG",
+      "hash": "1cb8ec665609a2cd",
+      "wagered": 73.84,
       "prize": 25
     },
     {
       "rank": 2,
-      "masked": "Hu**GG",
-      "hash": "1cb8ec665609a2cd",
-      "wagered": 2686.02,
+      "masked": "Ma*******pa",
+      "hash": "8d418f08bb4ad396",
+      "wagered": 7.09,
       "prize": 15
     },
     {
       "rank": 3,
-      "masked": "Sp**********in",
-      "hash": "6b3a082df5a51bb0",
-      "wagered": 1878.56,
+      "masked": "Il**********lI",
+      "hash": "75ccb309dfb94bea",
+      "wagered": 2.12,
       "prize": 10
     },
     {
       "rank": 4,
-      "masked": "ma*********69",
-      "hash": "292eeb73baf376eb",
-      "wagered": 1787.76,
-      "prize": 0
-    },
-    {
-      "rank": 5,
-      "masked": "Il**********lI",
-      "hash": "75ccb309dfb94bea",
-      "wagered": 1434.28,
-      "prize": 0
-    },
-    {
-      "rank": 6,
       "masked": "Bo***********in",
       "hash": "c1b1709a77ef20b9",
-      "wagered": 277.1,
-      "prize": 0
-    },
-    {
-      "rank": 7,
-      "masked": "St**********in",
-      "hash": "9c88358f31923f2e",
-      "wagered": 105.47,
-      "prize": 0
-    },
-    {
-      "rank": 8,
-      "masked": "Mr*******LS",
-      "hash": "63e115514ac698a0",
-      "wagered": 96.41,
-      "prize": 0
-    },
-    {
-      "rank": 9,
-      "masked": "Sp*********in",
-      "hash": "9c0cf7465a5dcc4c",
-      "wagered": 67.63,
-      "prize": 0
-    },
-    {
-      "rank": 10,
-      "masked": "ma********dy",
-      "hash": "c31b097b4b62e66d",
-      "wagered": 44.76,
-      "prize": 0
-    },
-    {
-      "rank": 11,
-      "masked": "Ma*********rv",
-      "hash": "c85c0b8a3dace0c3",
-      "wagered": 10.49,
-      "prize": 0
-    },
-    {
-      "rank": 12,
-      "masked": "Ja******Jr",
-      "hash": "cba88d73f2ff8401",
       "wagered": 0.98,
       "prize": 0
     }
